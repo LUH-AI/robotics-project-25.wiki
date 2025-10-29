@@ -2,7 +2,7 @@ Welcome to the robotics-project-25 wiki!
 
 Meeting: Wednesday, 10 to 12 am
 
-Subteams: 
+* Subteams: 
     * Simulation
     * Training and Image Recognition
     * Deployment
