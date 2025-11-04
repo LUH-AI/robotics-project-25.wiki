@@ -1,3 +1,3 @@
-https://github.com/LUH-AI/robotics-project-25/wiki/TOP-List
+[Meetings](https://github.com/LUH-AI/robotics-project-25/wiki/TOP-List)
 
-https://github.com/LUH-AI/robotics-project-25/wiki/Technical-Overview-of-Robotic-Autonomy-Stacks
+(Training & Image Recognition)[https://github.com/LUH-AI/robotics-project-25/wiki/Technical-Overview-of-Robotic-Autonomy-Stacks]
