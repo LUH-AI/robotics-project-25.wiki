@@ -1,5 +1,3 @@
-## Technical Overview: Go2 EDU ROS 2 Stack (SLAM, Nav2, YOLO, Exploration)
-
 ### SLAM – LiDAR, Visual, and Point Cloud Approaches
 
 Simultaneous Localization and Mapping (SLAM) addresses two coupled problems: estimating the robot’s pose while simultaneously building a map of the environment. For the Go2 EDU, several SLAM methods can be applied depending on the available sensors.
