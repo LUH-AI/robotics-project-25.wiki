@@ -1,3 +1,22 @@
+## Techstack
+- Robot Interaction
+  - [ROS2](https://docs.ros.org/en/foxy/index.html): Interaction between our Agent and the Robot
+- Pathfinding
+  - [NAV2](https://github.com/LUH-AI/robotics-project-25/wiki/Technical-Overview-of-Robotic-Autonomy-Stacks/_edit#nav2--path-planning-and-motion-control): Pathfinding Environment, building a Behaviour Tree.
+- RL Agent:
+  - [StableBaseline3](https://stable-baselines3.readthedocs.io/en/master/guide/algos.html): RL Agent implementation.
+  - [Gym](https://gymnasium.farama.org/): Environment to train the Agent in.
+  - [IsaacLab](https://developer.nvidia.com/isaac/lab): Simulation of the Environment (compatible with Gym Envs)
+  - Exploration
+    - [Frontier-Based Exploration](https://github.com/LUH-AI/robotics-project-25/wiki/Technical-Overview-of-Robotic-Autonomy-Stacks/_edit#exploration--frontier-based-exploration): ROS2 Exploration module.
+    - Intrinsic Rewards:
+      - ExploreGO
+- Input to Agent
+  - [Visual SLAM](https://github.com/LUH-AI/robotics-project-25/wiki/Technical-Overview-of-Robotic-Autonomy-Stacks/_edit#slam--lidar-visual-and-point-cloud-approaches): Building a RTAB-Map (Point Cloud) from Image inputs.
+
+
+
+
 ### SLAM – LiDAR, Visual, and Point Cloud Approaches
 
 Simultaneous Localization and Mapping (SLAM) addresses two coupled problems: estimating the robot’s pose while simultaneously building a map of the environment. For the Go2 EDU, several SLAM methods can be applied depending on the available sensors.
