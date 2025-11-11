@@ -1,1 +1,1 @@
-.
+The go2 can be controlled using the [Unitree python sdk2](https://github.com/unitreerobotics/unitree_sdk2_python). 
