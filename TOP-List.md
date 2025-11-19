@@ -1,4 +1,4 @@
-# Meeting 12/11
+# Meeting 19/11
 
 - **Top 1:** All subteams present their progress (all, 10 min)
 - **Top 2:** IsaacLab or IsaacGym?? (All, 15 min)
