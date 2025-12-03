@@ -1,27 +1,57 @@
-# File Structure
-### cd ~/Desktop
-**/Isaac-Go2-Ros**   
-Docker and what we have already worked on last week from this git repo: https://github.com/Zhefan-Xu/isaac-go2-ros2   
 
-**/IsaacLab**   
-Actual isaaclab 🙂   
+# Overview
 
-**/usda_files**   
-Attempt to generate isaasim actiongraphs   
+## Current TODO
+- Get familiar with Visual SLAM & how to use it
+- Write out Simulation World
+- ... 
 
-actiongraphs: manualy map robot input/output to ros2
-
-
-### cd ~/robo_project
-**/cd robotics-project-25**   
-You can find our git repo
+## usda_files
+USDA Files are a environment/World defined via the visual editor of IsaacSim. 
+These can be loaded and used for the simulation / training environment. 
 
 
-# Run commands
-**start isaaclab in our project:**   
-- TODO
- 
-**to start env run**   
+(Attempt to generate isaasim actiongraphs.
+actiongraphs: manualy map robot input/output to ros2)
+
+-----
+
+## Find out git repo at: 
+`~/robo_project/robotics-project-25`
+
+----
+
+## Start Isaacsim (Conda Environment)
+To start env run:
 ```bash
 conda activate env_isaaclab
+```
+In here you can simply type `isaacsim` to start the program. 
+Alternatively you can execute the following command in order to start Isaacsim with a simple World & Go2 robot set up 
+```bash
+cd ~/robo_project/robotics-project-25/isaac_sim/robotics_project_25/source/robotics_project_25/robotics_project_25/tasks/direct/robotics_project_25 && \
+python test_new_script.py
+```
+See the file `~/robo_project/robotics-project-25/isaac_sim/robotics_project_25/source/robotics_project_25/robotics_project_25/tasks/direct/robotics_project_25/test_new_script.py` for implementation details 
+
+
+
+
+## Start VISUAL SLAM ROS
+See <https://nvidia-isaac-ros.github.io/v/release-3.2/repositories_and_packages/isaac_ros_visual_slam/isaac_ros_visual_slam/index.html>
+(We are using verison 3.2; Select at the bottom left of the Docs-page)
+
+Start container: 
+```bash
+cd ${ISAAC_ROS_WS}/src/isaac_ros_common && \
+   ./scripts/run_dev.sh
+```
+
+If a command does not work in here, maybe install 
+```base
+sudo apt-get install -y ros-humble-isaac-ros-visual-slam
+```
+and 
+```base
+sudo apt-get install -y ros-humble-isaac-ros-examples ros-humble-isaac-ros-realsense
 ```
