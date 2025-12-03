@@ -21,13 +21,14 @@ actiongraphs: manualy map robot input/output to ros2)
 
 ----
 
-## Start Isaacsim (Conda Environment)
-To start env run:
+## Start Isaacsim (5.1) (Conda Environment)
+Isaacsim/lab is installed via `pip` in a Conda environment.
+To start the environment run:
 ```bash
 conda activate env_isaaclab
 ```
 In here you can simply type `isaacsim` to start the program. 
-Alternatively you can execute the following command in order to start Isaacsim with a simple World & Go2 robot set up 
+Alternatively you can execute the following command in order to start IsaacSim with a simple World & Go2 robot set up 
 ```bash
 cd ~/robo_project/robotics-project-25/isaac_sim/robotics_project_25/source/robotics_project_25/robotics_project_25/tasks/direct/robotics_project_25 && \
 python test_new_script.py
