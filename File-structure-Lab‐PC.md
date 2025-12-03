@@ -22,7 +22,7 @@ actiongraphs: manualy map robot input/output to ros2)
 ----
 
 ## Start Isaacsim (5.1) (Conda Environment)
-Isaacsim/lab is installed via `pip` in a Conda environment.
+Isaacsim/lab is installed via `pip` in a Conda environment (see <https://isaac-sim.github.io/IsaacLab/main/source/setup/installation/pip_installation.html>).
 To start the environment run:
 ```bash
 conda activate env_isaaclab
