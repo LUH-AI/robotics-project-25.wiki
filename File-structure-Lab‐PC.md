@@ -25,17 +25,22 @@ actiongraphs: manualy map robot input/output to ros2)
 Isaacsim/lab is installed via `pip` in a Conda environment (see <https://isaac-sim.github.io/IsaacLab/main/source/setup/installation/pip_installation.html>).
 To start the environment run:
 ```bash
-conda activate env_isaaclab
+conda activate env_isaaclab3
 ```
 In here you can simply type `isaacsim` to start the program. 
 Alternatively you can execute the following command in order to start IsaacSim with a simple World & Go2 robot set up 
 ```bash
-cd ~/robo_project/robotics-project-25/isaac_sim/robotics_project_25/source/robotics_project_25/robotics_project_25/tasks/direct/robotics_project_25 && \
-python test_new_script.py
+cd /home/rlproject25/robo_project/test_some_stuff/isaaclab_own_project_test/TestOwnIsaaclabProject/source/TestOwnIsaaclabProject/TestOwnIsaaclabProject/tasks/direct && \
+python test_script2.py
 ```
-See the file `~/robo_project/robotics-project-25/isaac_sim/robotics_project_25/source/robotics_project_25/robotics_project_25/tasks/direct/robotics_project_25/test_new_script.py` for implementation details 
+See the file `/home/rlproject25/robo_project/test_some_stuff/isaaclab_own_project_test/TestOwnIsaaclabProject/source/TestOwnIsaaclabProject/TestOwnIsaaclabProject/tasks/direct/tests_script2.py` for implementation details 
 
 
+
+## Visualize topic in rviz2
+1. Type in terminal `rviz2`
+2. In the bottom right select `Add`, go to `By Topic` and select whatever topic you would like to visualize.
+3. Set the `Fixed Frame` in the Global Options to the `fixed_frame` of the Topic (e.g. `world`).
 
 
 ## Start VISUAL SLAM ROS
