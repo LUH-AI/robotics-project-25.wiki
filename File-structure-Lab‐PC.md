@@ -61,3 +61,16 @@ and
 ```base
 sudo apt-get install -y ros-humble-isaac-ros-examples ros-humble-isaac-ros-realsense
 ```
+
+## Alternative: RTAB Map
+```
+cd /home/rlproject25/robo_project/test_some_stuff/go2-slam-nav/src; 
+source ../../rslidar_sdk/install/local_setup.bash;
+source ../../rslidar_sdk/install/local_setup.bash;
+source ../../rslidar_sdk/install/local_setup.bash;
+```
+
+Start via: 
+``` 
+ros2 launch go2_slam_nav rtab_lidar.launch.py
+```
