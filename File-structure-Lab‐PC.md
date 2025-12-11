@@ -85,3 +85,7 @@ See
 <https://github.com/Sayantani-Bhattacharya/unitree_ros2/tree/1b3b20c626f881d910046c1452aeb47b24cac752>
 
 and follow Steps under *2. Compile cyclone dds*.
+
+### Creating publishers in python
+https://stackoverflow.com/questions/74976911/create-an-odometry-publisher-node-in-python-ros2
+https://docs.omniverse.nvidia.com/extensions/latest/ext_replicator/custom_writer.html
