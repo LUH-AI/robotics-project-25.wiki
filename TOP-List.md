@@ -4,3 +4,8 @@
 - **Top 2:** Presentation (Vihara, 10 min)
 
 - **Top n:** Planning the next steps
+
+# Meeting 14.07.26
+- **All agree, no more RL :( **
+- **Why does the robot rotate after detecting an object?**
+- **Detect -> if lost the object -> the robot does not search again**
